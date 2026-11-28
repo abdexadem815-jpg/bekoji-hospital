@@ -1,0 +1,6 @@
+{
+  "name": "Bekoji Digital Patient Registration & Appointment System",
+  "description": "Outpatient patient registration, duplicate prevention, appointment scheduling, and clinical desk management system for Bekoji Primary Hospital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
